@@ -1,5 +1,9 @@
-![ASCII hands](another ascii.jpg)
+<p align="center">
+  <img src="another%20ascii.jpg" width="100%" alt="AZAA-brat banner">
+</p>
+
 ---
+
 #  👋 Hi, Assalomu Aleykum or whatever language you speak I'm **Ikramov Aziz**
 
 Welcome to my portfolio!
