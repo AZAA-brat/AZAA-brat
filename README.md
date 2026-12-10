@@ -1,3 +1,5 @@
+![ASCII hands](another ascii.jpg)
+---
 #  👋 Hi, Assalomu Aleykum or whatever language you speak I'm **Ikramov Aziz**
 
 Welcome to my portfolio!
