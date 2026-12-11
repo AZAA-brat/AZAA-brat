@@ -1,14 +1,10 @@
 <p align="center">
   <img src="another%20ascii.jpg" width="100%" alt="AZAA-brat banner">
 </p>
-<h1 align="center"><b>HI 👋! Imma Aziz</b></h1>
+<p align="center"><b><font size="6">HI 👋! Imma Aziz</font></b></p>
 
----
-
-<h1 align="center"><b>Backend Developer</b></h1>
-<h1 align="center"><i>I just build things Gang</i></h1>
-
----
+<p align="center"><b><font size="6">Backend Developer</font></b></p>
+<p align="center"><i><font size="6">I just build things Gang</font></i></p>
 
 <table>
     <tr>
