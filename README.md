@@ -5,8 +5,9 @@
 
 ---
 
-<h1 align="center"><b>Backend Developer</b></h1>
-<h2 align="center"><i>I just build things Gang</i></h2>
+<p align="center"><font size="5"><b>Backend Developer</b></font></p>
+<p align="center"><i><font size="4">I just build things Gang</font></i></p>
+<p align="center"><sub><font size="2">Build scalable, fast and reliable Projects</font></sub></p>
 
 ---
 
@@ -15,7 +16,7 @@
         <td align="center" valign="middle" width="50%">
         Hello there stranger! I am Ikramov Aziz<br>
         17 years old Python Developer who builds telegram bots<br>
-        and API services for websites with Django and DRF<br>
+        and, API services for websites with Django and DRF<br>
         </td>
         <td width="50%">
             <div align="right">
@@ -37,8 +38,4 @@ me = {
     "frameworks": ["Django", "DRF"]
 }
 ```
-
-[![AZAA-brat's GitHubstats](https://github-readme-stats.vercel.app/api?username=AZAA-brat&show_icons=true&theme=tokyonight)](https://github.com/AZAA-brat)
-
-[![TopLanguages](https://github-readme-stats.vercel.app/api/top-langs/?username=AZAA-brat&layout=compact&langs_count=5&theme=tokyonight)](https://github.com/AZAA-brat)
 
