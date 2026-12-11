@@ -3,7 +3,6 @@
 </p>
 <h1 align="center"><b>HI 👋! Imma Aziz</b></h1>
 
----
 
 <p align="center"><font size="5"><b>Backend Developer</b></font></p>
 <p align="center"><i><font size="4">I just build things Gang</font></i></p>
