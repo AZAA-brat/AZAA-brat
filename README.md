@@ -40,16 +40,16 @@ me = {
 
 ---
 
-<h1 align="center"><b>Languages</b></h1>
-
+<p align="center"><font size="5"><b>Languages I know</b></font></p>
 <div align="center">
 
 [![Skills](https://skillicons.dev/icons?i=py,html,css,js,ts)](https://github.com/AZAA-brat)
 
 </div>
 
+---
 
-<h1 align="center"><b>Frameworks I work(ed) with</b></h1>
+<p align="center"><font size="5"><b>Frameworks I work(ed) with</b></font></p>
 
 <div align="center">
 
@@ -60,11 +60,14 @@ me = {
 ![DRF](https://img.shields.io/badge/Django_REST-A30000?style=flat-square&logo=django&logoColor=white)
 </div>
 
+---
 
-<h1 align="center"><b>Tools I work with</b></h1>
+<p align="center"><font size="5"><b>Tools I use</b></font></p>
 
 <div align="center">
 
 ![tools](https://skillicons.dev/icons?i=git,github,vscode,pycharm)
 
 </div>
+
+---
