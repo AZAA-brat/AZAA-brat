@@ -3,8 +3,13 @@
 </p>
 <p align="center"><b><font size="6">HI 👋! Imma Aziz</font></b></p>
 
+---
+
 <p align="center"><b><font size="6">Backend Developer</font></b></p>
+
 <p align="center"><i><font size="6">I just build things Gang</font></i></p>
+
+---
 
 <table>
     <tr>
@@ -30,8 +35,8 @@ me = {
     "name": "Aziz",
     "age": 17,
     "languages": "Python",
-    "frameworks": ["Django", "DRF"],
-    
+    "frameworks": ["Django", "DRF"]
 }
 ```
+
 
