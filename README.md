@@ -37,6 +37,7 @@ me = {
     "frameworks": ["Django", "DRF"]
 }
 ```
+
 ---
 
 <h1 align="center"><b>Languages</b></h1>
@@ -47,7 +48,6 @@ me = {
 
 </div>
 
----
 
 <h1 align="center"><b>Frameworks I work(ed) with</b></h1>
 
@@ -60,7 +60,6 @@ me = {
 ![DRF](https://img.shields.io/badge/Django_REST-A30000?style=flat-square&logo=django&logoColor=white)
 </div>
 
----
 
 <h1 align="center"><b>Tools I work with</b></h1>
 
