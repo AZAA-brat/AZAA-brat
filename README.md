@@ -37,4 +37,35 @@ me = {
     "frameworks": ["Django", "DRF"]
 }
 ```
+---
 
+<h1 align="center"><b>Languages</b></h1>
+
+<div align="center">
+
+[![Skills](https://skillicons.dev/icons?i=py,html,css,js,ts)](https://github.com/AZAA-brat)
+
+</div>
+
+---
+
+<h1 align="center"><b>Frameworks I work(ed) with</b></h1>
+
+<div align="center">
+
+[![Frameworks](https://skillicons.dev/icons?i=react,django,tailwind)](https://github.com/AZAA-brat)
+
+![aiogram](https://img.shields.io/badge/aiogram-2CA5E0?style=flat-square&logo=telegram&logoColor=white)
+![i18n](https://img.shields.io/badge/i18n-4285F4?style=flat-square&logo=googletranslate&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST-A30000?style=flat-square&logo=django&logoColor=white)
+</div>
+
+---
+
+<h1 align="center"><b>Tools I work with</b></h1>
+
+<div align="center">
+
+![tools](https://skillicons.dev/icons?i=git,github,vscode,pycharm)
+
+</div>
