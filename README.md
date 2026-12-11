@@ -19,7 +19,7 @@
         </td>
         <td width="50%">
             <div align="right">
-                <img width="400" src="guy.jpeg" alt="just guy">
+                <img width="600" src="guy.jpeg" alt="just guy">
             </div>
         </td>
     </tr>
