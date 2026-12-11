@@ -1,13 +1,12 @@
 <p align="center">
   <img src="another%20ascii.jpg" width="100%" alt="AZAA-brat banner">
 </p>
-<p align="center"><b><font size="6">HI 👋! Imma Aziz</font></b></p>
+<h1 align="center"><b>HI 👋! Imma Aziz</b></h1>
 
 ---
 
-<p align="center"><b><font size="6">Backend Developer</font></b></p>
-
-<p align="center"><i><font size="6">I just build things Gang</font></i></p>
+<h1 align="center"><b>Backend Developer</b></h1>
+<h2 align="center"><i>I just build things Gang</i></h2>
 
 ---
 
@@ -39,4 +38,7 @@ me = {
 }
 ```
 
+[![AZAA-brat's GitHubstats](https://github-readme-stats.vercel.app/api?username=AZAA-brat&show_icons=true&theme=tokyonight)](https://github.com/AZAA-brat)
+
+[![TopLanguages](https://github-readme-stats.vercel.app/api/top-langs/?username=AZAA-brat&layout=compact&langs_count=5&theme=tokyonight)](https://github.com/AZAA-brat)
 
