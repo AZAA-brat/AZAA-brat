@@ -1,7 +1,7 @@
 <p align="center">
   <img src="another%20ascii.jpg" width="100%" alt="AZAA-brat banner">
 </p>
-<h1 align="center"><b>HI 👋! Imma Aziz</b></h1>
+<h1 align="center"><b>HI 👋 ! Imma Aziz</b></h1>
 
 
 <p align="center"><font size="5"><b>Backend Developer</b></font></p>
@@ -49,7 +49,7 @@ me = {
 
 ---
 
-<p align="center"><font size="5"><b>Frameworks I work(ed) with</b></font></p>
+<p align="center"><font size="5"><b>Frameworks & databases I work(ed) with</b></font></p>
 
 <div align="center">
 
@@ -58,6 +58,8 @@ me = {
 ![aiogram](https://img.shields.io/badge/aiogram-2CA5E0?style=flat-square&logo=telegram&logoColor=white)
 ![i18n](https://img.shields.io/badge/i18n-4285F4?style=flat-square&logo=googletranslate&logoColor=white)
 ![DRF](https://img.shields.io/badge/Django_REST-A30000?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
 </div>
 
 ---
@@ -71,3 +73,11 @@ me = {
 </div>
 
 ---
+
+
+<p align="center"><font size="5"><b>Github stats</b></font></p>
+  <img src="https://github-stats-extended.vercel.app/api?username=AZAA-brat&show_icons=true&theme=dark" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AZAA-brat&layout=compact&theme=dark" alt="Top languages" />
+
+---
+
