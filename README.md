@@ -14,8 +14,9 @@
     <tr>
         <td align="center" valign="middle" width="50%">
         Hello there stranger! I am Ikramov Aziz<br>
-        17 years old Python Developer who builds telegram bots<br>
-        and, API services for websites with Django and DRF<br>
+        17 years old Python Developer who loves to build telegram bots<br>
+        with aiogram and other modules, whilst building API services for<br>
+        websites with Django and DRF framework<br>
         </td>
         <td width="50%">
             <div align="right">
@@ -34,7 +35,7 @@ me = {
     "name": "Aziz",
     "age": 17,
     "languages": "Python",
-    "frameworks": ["Django", "DRF"]
+    "frameworks": ["Django", "DRF", "aiogram"]
 }
 ```
 
@@ -81,3 +82,6 @@ me = {
 
 ---
 
+<p align="center">
+  <img src="ending.jpg" width="100%" alt="AZAA-brat banner">
+</p>
